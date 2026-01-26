@@ -57,7 +57,7 @@ CREATE INDEX idx_rental_customer_date ON rental(customer_id, rental_date);
 
 **Типы индексов в MySQL:**
 
-*Общие* 
+*Общие:* 
   - B-tree — основной тип
   - Hash — только для MEMORY таблиц, транзакционно не безопасен
 
