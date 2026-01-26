@@ -40,6 +40,7 @@ CREATE INDEX idx_rental_customer_date ON rental(customer_id, rental_date);
 # Решение 3
 
 **Типы индексов в PostgreSQL:**
+
 *Общие:*
   - B-tree (дерево) — для сортировки, сравнений, диапазонов
   - Hash — для точного равенства (=)
@@ -55,6 +56,7 @@ CREATE INDEX idx_rental_customer_date ON rental(customer_id, rental_date);
   - Covering indexes (INCLUDE) — добавочные колонки без сортировки
 
 **Типы индексов в MySQL:**
+
 *Общие* 
   - B-tree — основной тип
   - Hash — только для MEMORY таблиц, транзакционно не безопасен
